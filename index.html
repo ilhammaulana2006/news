@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Berita Terbaru - Portal News Profesional</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        header {
+            background-color: #007bff;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        nav {
+            background-color: #0056b3;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: white;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        .main-article {
+            display: flex;
+            margin-bottom: 20px;
+        }
+        .main-article img {
+            width: 50%;
+            height: auto;
+            margin-right: 20px;
+        }
+        .main-article h2 {
+            margin-top: 0;
+        }
+        .sidebar {
+            float: right;
+            width: 30%;
+            padding-left: 20px;
+        }
+        .sidebar h3 {
+            color: #007bff;
+        }
+        .article-list {
+            list-style: none;
+            padding: 0;
+        }
+        .article-list li {
+            margin-bottom: 10px;
+        }
+        .article-list a {
+            text-decoration: none;
+            color: #333;
+        }
+        .article-list a:hover {
+            color: #007bff;
+        }
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            margin-top: 20px;
+        }
+        @media (max-width: 768px) {
+            .main-article {
+                flex-direction: column;
+            }
+            .main-article img {
+                width: 100%;
+                margin-right: 0;
+            }
+            .sidebar {
+                float: none;
+                width: 100%;
+                padding-left: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Portal News Profesional</h1>
+        <p>Berita Terpercaya dan Terbaru</p>
+    </header>
+    <nav>
+        <a href="#">Beranda</a>
+        <a href="#">Politik</a>
+        <a href="#">Ekonomi</a>
+        <a href="#">Teknologi</a>
+        <a href="#">Olahraga</a>
+        <a href="#">Kontak</a>
+    </nav>
+    <div class="container">
+        <div class="main-article">
+            <img src="https://via.placeholder.com/600x400?text=Artikel+Utama" alt="Artikel Utama">
+            <div>
+                <h2>Judul Artikel Utama: Perkembangan Teknologi AI Terbaru</h2>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+                <a href="#" style="color: #007bff;">Baca Selengkapnya</a>
+            </div>
+        </div>
+        <div class="sidebar">
+            <h3>Berita Terpopuler</h3>
+            <ul class="article-list">
+                <li><a href="#">Judul Berita 1: Peristiwa Penting Hari Ini</a></li>
+                <li><a href="#">Judul Berita 2: Analisis Ekonomi Global</a></li>
+                <li><a href="#">Judul Berita 3: Inovasi di Dunia Olahraga</a></li>
+                <li><a href="#">Judul Berita 4: Update Politik Nasional</a></li>
+            </ul>
+        </div>
+        <div style="clear: both;"></div>
+    </div>
+    <footer>
+        <p>&copy; 2023 Portal News Profesional. Semua Hak Dilindungi.</p>
+    </footer>
+</body>
+</html>
